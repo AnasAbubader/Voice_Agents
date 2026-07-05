@@ -1,0 +1,27 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environment
+.venv/
+
+# Local data — never commit real customer data or face embeddings
+cafe.db
+*.db
+*.db-journal
+
+# DeepFace / model caches (auto-downloaded, don't commit)
+.deepface/
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/
